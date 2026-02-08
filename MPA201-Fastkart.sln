@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36908.2
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MPA201-Fastkart", "MPA201-Fastkart\MPA201-Fastkart.csproj", "{CD936A4D-08A4-4A2C-9333-2E0BB0594EFA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{CD936A4D-08A4-4A2C-9333-2E0BB0594EFA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{CD936A4D-08A4-4A2C-9333-2E0BB0594EFA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{CD936A4D-08A4-4A2C-9333-2E0BB0594EFA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{CD936A4D-08A4-4A2C-9333-2E0BB0594EFA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {545F8F87-5152-4764-96A4-4CBAF55FD737}
+	EndGlobalSection
+EndGlobal

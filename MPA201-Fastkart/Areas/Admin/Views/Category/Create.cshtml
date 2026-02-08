@@ -1,0 +1,37 @@
+﻿@using MPA201_Fastkart.ViewModels
+@model CategoryCreateVM
+
+<div class="container">
+
+    <div class="row">
+
+
+        <form method="post" class="method">
+            <div class="form-group">
+                <label asp-for="CategoryLanguages[0].Name"></label>
+                <input asp-for="CategoryLanguages[0].Name" class="form-control" placeholder="Azerbaycan dilinde ad">
+                <input type="hidden" asp-for="CategoryLanguages[0].LanguageCode" value="az" />
+                <span asp-validation-for="CategoryLanguages[0].Name" class="text-danger"></span>
+
+            </div>
+            <div class="form-group">
+                <label asp-for="CategoryLanguages[1].Name"></label>
+                <input asp-for="CategoryLanguages[1].Name" class="form-control" placeholder="Ingilis dilinde ad">
+                <input type="hidden" asp-for="CategoryLanguages[1].LanguageCode" value="en" />
+                <span asp-validation-for="CategoryLanguages[1].Name" class="text-danger"></span>
+
+            </div>
+            <div class="form-group">
+                <label asp-for="CategoryLanguages[2].Name"></label>
+                <input asp-for="CategoryLanguages[2].Name" class="form-control" placeholder="Rus dilinde ad">
+                <input type="hidden" asp-for="CategoryLanguages[2].LanguageCode" value="ru" />
+                <span asp-validation-for="CategoryLanguages[2].Name" class="text-danger"></span>
+
+            </div>
+
+            <button type="submit" class="btn btn-primary">Submit</button>
+        </form>
+
+    </div>
+
+</div>
